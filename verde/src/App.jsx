@@ -47,6 +47,8 @@ getData = (e) => {
 
   console.log("get data")
 
+//  **********  New Url is this https://api.open-meteo.com/v1/forecast
+  
   fetch('https://jsonplaceholder.typicode.com/todos/1')
   .then(response => response.json())
   .then(json => console.log(json))
